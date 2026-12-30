@@ -43,7 +43,7 @@ export default [
     audienceType: "Banks and lenders processing government subvention schemes",
     subtitle: "Subvention Processing Engine for Claims Tracing, Reconciliation and Audit",
     highlights: ["Automated claim tracing &amp; validation", "Rule-based calculation engines", "Complete transaction traceability", "Automated multi-party reconciliation"],
-    roi: "Eliminates audit leaks and manual settlement delays.",
+    roi: "Every claim calculated by rule, traced and reconciled.",
     hero: {
       title: "KCC crop loans · Apr–Jun claim",
       steps: [["Find eligible loans", "done"], ["Calculate the claim", "done"], ["Approve &amp; file", "run"], ["Reconcile &amp; credit", "queue"]],
