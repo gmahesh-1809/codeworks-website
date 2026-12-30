@@ -20,11 +20,11 @@ export default [
     category: "Credit assessment and investigation software",
     audienceType: "Banks, NBFCs and lenders",
     subtitle: "AI Credit Assessment &amp; Investigation",
-    highlights: ["Multi-agent support", "Inconsistency &amp; risk detection", "Intelligent Copilot", "Non-invasive deployment layer"],
-    roi: "Cuts credit investigation turnaround time by 60%.",
+    highlights: ["Five AI assistants", "Inconsistency &amp; risk detection", "Monitoring after the loan", "Non-invasive deployment layer"],
+    roi: "The same checks on every file, with the working shown.",
     hero: {
       title: "Indigo Loom Works · ₹2 Cr loan",
-      steps: [["Document Verification", "done"], ["Investigation", "run"], ["Credit Assessment Report", "queue"], ["Credit Copilot", "ready"]],
+      steps: [["Document Checker", "done"], ["Investigator", "run"], ["Memo Writer", "queue"], ["Research Assistant", "ready"]],
       findings: [["Revenue in P&L 15% above GST returns", "flag", "Flag"], ["Factory licence missing · requested", "warn", "Review"]],
       note: ["No director defaults found", "ok", "Clear"],
     },
@@ -43,7 +43,7 @@ export default [
     audienceType: "Banks and lenders processing government subvention schemes",
     subtitle: "Subvention Processing Engine for Claims Tracing, Reconciliation and Audit",
     highlights: ["Automated claim tracing &amp; validation", "Rule-based calculation engines", "Complete transaction traceability", "Automated multi-party reconciliation"],
-    roi: "Eliminates audit leaks and manual settlement delays.",
+    roi: "Every claim calculated by rule, traced and reconciled.",
     hero: {
       title: "KCC crop loans · Apr–Jun claim",
       steps: [["Find eligible loans", "done"], ["Calculate the claim", "done"], ["Approve &amp; file", "run"], ["Reconcile &amp; credit", "queue"]],

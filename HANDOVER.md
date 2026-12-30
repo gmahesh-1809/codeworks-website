@@ -89,12 +89,9 @@ Already confirmed: the governing courts are **Mumbai, Maharashtra**. The build p
 #### 3.2 Content review
 - [ ] **Privacy Policy and Terms.** These are drafts written from how the site actually works: no cookies, no analytics, enquiries stored in Google Workspace, hosting on GitHub Pages. They are not legal advice.
 - [ ] **Marketing claims that need evidence or softer wording:**
-  - "Cuts credit investigation turnaround time by 60%" (Products page, Drishti page)
-  - "Eliminates audit leaks and manual settlement delays" (Products page, Spectra page)
-  - "without hallucinations or black-box guesswork" (Technology page)
   - "millions of daily critical transactions" (Company page)
   - "30+ Years Carrier-Grade Engineering" (Home, Company). Was "Telecom-Grade Legacy" until 6 October 2026; the 30 years still need confirming.
-  - Assay's "ROI Impact" line ("Checks every claim before payout…") is descriptive, because Assay has not yet been measured on real claims. Replace it with a figure once one exists.
+  - Assay's "What you get" line (labelled "ROI Impact" until 30 December 2026) ("Checks every claim before payout…") is descriptive, because Assay has not yet been measured on real claims. Replace it with a figure once one exists.
 - [ ] **Assay wording after the 6 October rounds:** the Assay team should read the live Assay page. Their fix list marked some sentences "correct, do not change", and later rounds shortened them (e.g. "Calculated, Not Estimated", the Key Highlight on thresholds). No fact was changed.
 - [ ] **Home page product windows:** each now previews the same illustrative example case its product page tells in full (Indigo Loom Works MSME loan, KCC crop-loan claim, total-loss car claim), with an "Illustrative" tag; Spectra's steps are in the real order (file with the agency, then reconcile). Confirm with the product owners together with the illustrations below. They're in the `hero` entries in `src/_data/products.js`.
 - [ ] **Product page workflow illustrations** (the four-step band on each product page, labelled "Illustrative example"): each follows one example case drawn from the product's own documentation. Confirm the details with each product's owner; they're in the `cw-viz` section of each product page.

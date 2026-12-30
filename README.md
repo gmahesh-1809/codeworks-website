@@ -87,7 +87,7 @@ First-time setup:
 ## Before launch: still to do
 
 - [ ] Legal details in `src/_data/site.js` (`legalName`, `registeredOffice`), plus the grievance officer in `src/privacy/index.md`. The build prints a warning while any are left.
-- [ ] Check the marketing claims ("cuts … by 60%", "eliminates audit leaks", "without hallucinations").
+- [x] Check the marketing claims ("cuts … by 60%", "eliminates audit leaks", "without hallucinations"): replaced 30 December 2026. Others still open are in HANDOVER.md §3.2.
 - [ ] Contact form: deploy the Apps Script (`apps-script/README.md`) and set `formEndpoint`.
 - [x] Case Studies and Insights are hidden until there is real content (see HANDOVER §3.4).
 
