@@ -89,9 +89,7 @@ Already confirmed: the governing courts are **Mumbai, Maharashtra**. The build p
 #### 3.2 Content review
 - [ ] **Privacy Policy and Terms.** These are drafts written from how the site actually works: no cookies, no analytics, enquiries stored in Google Workspace, hosting on GitHub Pages. They are not legal advice.
 - [ ] **Marketing claims that need evidence or softer wording:**
-  - "Cuts credit investigation turnaround time by 60%" (Products page, Drishti page)
   - "Eliminates audit leaks and manual settlement delays" (Products page, Spectra page)
-  - "without hallucinations or black-box guesswork" (Technology page)
   - "millions of daily critical transactions" (Company page)
   - "30+ Years Carrier-Grade Engineering" (Home, Company). Was "Telecom-Grade Legacy" until 6 October 2026; the 30 years still need confirming.
   - Assay's "ROI Impact" line ("Checks every claim before payout…") is descriptive, because Assay has not yet been measured on real claims. Replace it with a figure once one exists.

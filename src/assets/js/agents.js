@@ -1,4 +1,4 @@
-// Drishti.ai "Four Intelligent Agents": steps through the agents while that tab is visible.
+// Drishti.ai "Five AI Assistants": steps through the agents while that tab is visible.
 // The Pause/Play button controls it (WCAG 2.2.2); pointing at or clicking an agent shows it and pauses.
 // Never autoplays when reduced motion is requested.
 (function () {
