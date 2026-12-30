@@ -678,14 +678,7 @@ button[disabled]{opacity:.6;cursor:progress}
 /* Drishti.ai: five assistants in the row that holds four elsewhere */
 @media (min-width:1101px){.cw-agrid-5{grid-template-columns:repeat(5,1fr)}.cw-agrid-5 .cw-ag{padding:24px 18px 30px}.cw-agrid-5 .cw-ag .t{font-size:var(--fs-20,20px)}.cw-agrid-5 .cw-ag .bar{left:18px;right:18px}}
 @media (min-width:621px) and (max-width:1100px){.cw-agrid-5 .cw-ag:last-child{grid-column:1/-1;min-height:0}}
-/* Drishti.ai: video links (plain links, so the page itself still loads nothing from YouTube) */
-.cw-vids{margin-top:64px;padding:0 clamp(12px,2.5vw,32px)}
-.cw-vids h2{margin:0;font:700 var(--fs-h4)/1.15 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;color:var(--ink)}
-.cw-vids>p{margin:10px 0 18px;font-size:var(--fs-16);color:var(--ink-3)}
-.cw-vids ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line-3)}
-.cw-vids li{border-bottom:1px solid var(--line-3)}
-.cw-vids a{display:flex;align-items:center;gap:20px;min-height:44px;padding:16px 4px;color:var(--ink);text-decoration:none}
-.cw-vids .tx{flex:1;min-width:0;display:grid;gap:4px;font-size:var(--fs-16);color:var(--ink-3)}
-.cw-vids .tx b{font-size:var(--fs-18);color:var(--ink)}
-.cw-vids .len{white-space:nowrap;font-size:var(--fs-15);color:var(--ink-3)}
-.cw-vids a:hover b,.cw-vids a:hover .arr{color:var(--blue-text)}
+/* Product hero: the introduction video beside "Talk to Us" (a plain link, so the page loads nothing from YouTube) */
+.cw-herobtns{display:flex;flex-wrap:wrap;gap:12px}
+.cw-btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.cw-btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
