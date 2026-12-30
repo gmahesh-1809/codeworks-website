@@ -20,7 +20,7 @@ export default [
     category: "Credit assessment and investigation software",
     audienceType: "Banks, NBFCs and lenders",
     subtitle: "AI Credit Assessment &amp; Investigation",
-    highlights: ["Five AI assistants", "Inconsistency &amp; risk detection", "Monitoring after the loan", "Non-invasive deployment layer"],
+    highlights: ["Five AI assistants", "Inconsistency &amp; risk detection", "Post-sanction monitoring", "Non-invasive deployment layer"],
     roi: "The same checks on every file, with the working shown.",
     hero: {
       title: "Indigo Loom Works · ₹2 Cr loan",
