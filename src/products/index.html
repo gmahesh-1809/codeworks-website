@@ -4,7 +4,7 @@ active: products
 title: "Products: Drishti.ai, Spectra, Assay, Tarvanta | Codeworks"
 description: "Codeworks platforms: Drishti.ai for credit assessment, Spectra for subvention claims, Assay for insurance claims and Tarvanta for bank service charges."
 ---
-<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:end;padding:clamp(40px,5vw,72px) clamp(8px,2.5vw,32px) clamp(32px,4vw,48px)">
+<section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 64px;align-items:end;padding:clamp(20px,2.2vw,28px) clamp(8px,2.5vw,32px) clamp(32px,4vw,48px)">
   <div><div class="cw-eyebrow">Enterprise Technology Platforms</div>
   <h1 class="cw-h1" style="margin:16px 0 0;max-width:16ch;text-wrap:balance">Built for high-stakes financial operations.</h1></div>
 </section>
@@ -13,7 +13,7 @@ description: "Codeworks platforms: Drishti.ai for credit assessment, Spectra for
   
     {% for p in products -%}
     <article class="cw-rv" style="background:var(--surface);border:1px solid var(--line);border-radius:var(--r-xl);overflow:hidden;display:flex;flex-direction:column">
-      <div style="background:{{ p.color }};color:#fff;padding:clamp(28px,3.4vw,44px);min-height:clamp(180px,17vw,220px);display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+      <div style="background:{{ p.color }};color:#fff;padding:clamp(28px,3.4vw,44px);min-height:clamp(130px,11vw,150px);display:flex;flex-direction:column;justify-content:space-between;gap:24px">
         <span style="font-size:var(--fs-13);font-weight:700;letter-spacing:.14em;text-transform:uppercase">{{ p.label }}</span>
         <div><h2 style="display:block;margin:0;font:700 var(--fs-h1)/1 'Bricolage Grotesque';letter-spacing:-0.04em">{{ p.name }}</h2><p style="margin:14px 0 0;font-size:var(--fs-lead);line-height:1.4;max-width:36ch">{{ p.subtitle | safe }}</p></div>
       </div>
