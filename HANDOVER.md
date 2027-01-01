@@ -17,7 +17,7 @@ The Codeworks website is live. This file lists everything still to do, plus the 
 | Old preview | `fzmgt5c478-svg/codeworks-website` (personal account). Pages is off and the repository is private. Don't use it |
 | Build | Eleventy 3 static site, deployed by GitHub Actions on every push to `main` |
 | Domain and DNS | `codeworks.ind.in`, registered at **GoDaddy**, which also hosts its DNS (nameservers `ns47`/`ns48.domaincontrol.com`). Company email is **Google Workspace** (the MX records) |
-| Tests | `npm test` (43 behaviour checks, all passing) |
+| Tests | `npm test` (45 behaviour checks, all passing) |
 
 **Every push to `main` goes live within about 30 seconds.** Work on a branch (`site-updates`, or a short-lived branch per change that is deleted after merging), check it locally, then open a pull request into `main`. Merging is done by a person on GitHub, not by Claude Code. Branches on GitHub as of 6 October 2026: `main` and `site-updates` only; delete short-lived branches once merged.
 
@@ -34,12 +34,14 @@ The Codeworks website is live. This file lists everything still to do, plus the 
   - a contact form backend ready to connect (Apps Script)
 - Moved to the company repository and live on the custom domain (5 October 2026). See §3.5 for the steps still open.
 - Third product, **Assay** (claims integrity & settlement for insurers), added 6 October 2026 at `/products/assay/`. Its wording comes from the Assay brief in the `assay-core` repository (`collateral/Assay_Insurance_Brief.html`), approved for the website by the project owner. Assay uses the site's dark navy (`--cw-navy`) as its colour.
+- Fourth product, **Tarvanta** (service charges for banks and NBFCs), added in January 2027 at `/products/tarvanta/`. Its wording comes from the Tarvanta product brief in the `tarvanta-core` repository (`business/one-pagers/Tarvanta_Product_Brief.html`). It uses a deep teal (`--cw-teal`). Keep two statements accurate as the product moves on: "It is new, and we are choosing our first banks and NBFCs", and "Collecting through your loan system is not built yet". Say "a set of RBI rules", never all of them.
+- With four products, the home cards and the Products page show two across on wide screens, in two rows.
 - Home page reworked on 6 October 2026:
-  - the line above the heading names the fields served: "Lending · Insurance · Public-Scheme Finance" ([#4](https://github.com/gmahesh-1809/codeworks-website/pull/4))
+  - the line above the heading names the fields served: "Lending · Insurance · Public-Scheme Finance" ("Charges" added with Tarvanta) ([#4](https://github.com/gmahesh-1809/codeworks-website/pull/4))
   - less space above the heading, so the product cards start on the first screen of a laptop ([#4](https://github.com/gmahesh-1809/codeworks-website/pull/4))
   - "Telecom-Grade Legacy" / "telecom engineering" reworded to "carrier-grade engineering" on the Home and Company pages; the Company page description no longer lists telcos ([#4](https://github.com/gmahesh-1809/codeworks-website/pull/4))
   - the hero window switches between the three products, with a product switcher and Pause/Play, and an "Explore <product> →" link in each window ([#5](https://github.com/gmahesh-1809/codeworks-website/pull/5))
-- Products page shows three cards across on wide screens, with the names lined up ([#2](https://github.com/gmahesh-1809/codeworks-website/pull/2), [#3](https://github.com/gmahesh-1809/codeworks-website/pull/3)).
+- Products page showed three cards across on wide screens until Tarvanta was added, with the names lined up ([#2](https://github.com/gmahesh-1809/codeworks-website/pull/2), [#3](https://github.com/gmahesh-1809/codeworks-website/pull/3)).
 - Product pages on 6 October 2026:
   - Drishti and Spectra "Talk to Us" buttons preselect the product on the contact form, as Assay's do ([#6](https://github.com/gmahesh-1809/codeworks-website/pull/6))
   - Assay copy corrected against the product's code, from `assay-core/docs/internal/2026-10-06-website-copy-fixes.md` ([#8](https://github.com/gmahesh-1809/codeworks-website/pull/8))
@@ -97,6 +99,7 @@ Already confirmed: the governing courts are **Mumbai, Maharashtra**. The build p
   - **Drishti.ai:** an MSME working-capital loan of ₹2 Cr for **Indigo Loom Works Pvt Ltd, a fictional textile manufacturer**. GST revenue ₹18.4 Cr vs P&L ₹21.2 Cr (15% gap, limit 10%); DSCR 1.61× (policy minimum 1.25×); current ratio 1.38 (minimum 1.33). From `drishti-ai/docs/Drishti_AI_Visual_Walkthrough.md`.
   - **Spectra:** Kisan Credit Card crop loans under the government's interest subvention scheme (MISS), Spectra's reference domain in `subvention-core`: 1.5% subvention, ₹3 lakh cap, NPAs excluded, NABARD as payer; 1,240 loans, ₹38.6 L claimed, ₹37.9 L paid. Step titles renamed to plain steps (Find eligible loans, Calculate the claim, Approve & file, Reconcile & credit).
   - **Assay:** a ₹3.84 L total-loss car claim, from `assay-core` use cases M-01 and S-02 (10 days after inception, reported 4 days late, 93.7% of the ₹4.10 L cover; settled, then ₹62,000 salvage and ₹1,10,000 recovered).
+  - **Tarvanta:** a customer's fourth ATM withdrawal of the month, from story S7 in `tarvanta-core/docs/demo-stories.md`: three free, then ₹23 plus 18% GST of ₹4.14, ₹27.14 in all. The home window adds a card fee of ₹354 taken twice and a low-balance charge collected in part (₹300 of ₹472), from the same demo data.
 
 #### 3.3 Contact form backend (in the **company Google Workspace**)
 The form currently falls back to opening the visitor's email program. To connect it properly:
@@ -149,7 +152,7 @@ Still to do, outside the code:
 - [x] **Content Security Policy:** added on 6 October 2026 as a `<meta>` tag in `base.njk` (details in §5).
 
 ### P2: nice to have
-- [x] Product-page "Talk to Us" buttons preselect the product on the contact form: `/contact/?topic=drishti`, `?topic=spectra` and `?topic=assay`.
+- [x] Product-page "Talk to Us" buttons preselect the product on the contact form: `/contact/?topic=drishti`, `?topic=spectra`, `?topic=assay` and `?topic=tarvanta`.
 - [ ] Individual resource pages or PDFs in `src/assets/documents/` once real content exists.
 - [ ] Automatic broken-link checking in the deploy workflow.
 - [x] Services cards ended in lines like "→ Architectural Specs" that looked like links but weren't. They are now plain labels ("Deliverable: architectural specs").
@@ -197,7 +200,7 @@ Still to do, outside the code:
 - **Drishti agent cards:** their fill is `--ag-bg`: `#efefef` in light mode (the same grey Chrome's default button gave them before) and the raised-surface grey in dark mode. Until 7 October 2026 it was the browser's own button colour (`ButtonFace`), which made the cards mid grey in dark mode, with hard-to-read text (2.7:1).
 - **Product data:** templates read `products` directly. Don't import `products.js` into another data file (such as `nav.js`): the dev server then keeps a stale copy and edits only appear after restarting `npm start`.
 - **Type and radius tokens:** use `var(--fs-…)` and `var(--r-…)` for every new font size and corner radius, and the existing component classes before writing new inline styles. A size or radius that isn't on the scale is a sign to reuse a step, not to add one.
-- **Colour and numbering conventions** (from the design review): blue, green and navy are the three products' colours (and blue and green are also the logo's), so don't alternate them decoratively; use one neutral surface and the blue accent for groups of equal items. Use 01 / 02 / 03 markers only where the order is real: the Technology flow, Drishti's agents, the home window steps and Spectra's capabilities.
+- **Colour and numbering conventions** (from the design review): blue, green, navy and teal are the four products' colours (and blue and green are also the logo's), so don't alternate them decoratively; use one neutral surface and the blue accent for groups of equal items. Use 01 / 02 / 03 markers only where the order is real: the Technology flow, Drishti's agents, the home window steps and Spectra's capabilities.
 - **Line length:** in DM Sans a `ch` unit is wider than an average character, so `72ch` gave about 93 characters per line. Running text uses about `58ch` (around 75 characters).
 - **Content Security Policy** (`<meta http-equiv="Content-Security-Policy">` in `src/_includes/layouts/base.njk`): everything loads from the site itself, except the contact form's calls to `script.google.com` and `script.googleusercontent.com`. The one inline script (the saved light/dark theme) is allowed by its SHA-256 hash, which the build calculates with the `cspHash` filter, so editing that script needs no manual update. Any new inline script, external script, font, image or API must be added to the policy, or browsers will silently block it. `style-src` allows `'unsafe-inline'` while pages use `style=""` attributes. GitHub Pages can't send headers, so `frame-ancestors` (clickjacking protection) isn't available. In `npm start` only, the 404 page reports one violation: the dev server inlines its live-reload script there; the built 404 page doesn't have it.
 - **Home page carousel** (`src/assets/js/hero.js`): each product's window comes from its `hero` entry in `products.js`, so a new product needs one too. The first product's window is the one shown without JavaScript, and the one the page opens on. Rotation is every 6 seconds (the `cw-hfill` animation in `site.css`; the script advances when it ends). The windows are stacked in one grid cell; the 30px of bottom padding on each `.cw-slide` (removed below 1180px) is room for the floating note.

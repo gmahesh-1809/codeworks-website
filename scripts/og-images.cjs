@@ -11,7 +11,7 @@ const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Conte
 const ROOT = path.join(__dirname, '..');
 const ASSETS = path.join(ROOT, 'src', 'assets');
 // Dark-background versions of each product colour (the hero and fills stay as in products.js).
-const ACCENT = { blue: '#5cb7e4', green: '#8fc96a', navy: '#8fb3c4' };
+const ACCENT = { blue: '#5cb7e4', green: '#8fc96a', navy: '#8fb3c4', teal: '#6cc9c1' };
 
 const esc = (s) => String(s).replace(/&(?!amp;)/g, '&amp;').replace(/</g, '&lt;');
 
