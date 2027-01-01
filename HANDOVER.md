@@ -73,6 +73,12 @@ The Codeworks website is live. This file lists everything still to do, plus the 
 
 ## 3. Pending items
 
+### Next up (as of 1 January 2027)
+
+1. [ ] Connect the contact form (3.3).
+2. [ ] Add the company details (3.1).
+3. [ ] Make the Tarvanta introduction video Public on YouTube. The link stays the same.
+
 ### P0: must be done before launch
 
 #### 3.1 Company legal details
