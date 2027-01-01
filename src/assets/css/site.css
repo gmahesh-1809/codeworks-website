@@ -370,7 +370,7 @@ a.cw-navi{padding:0 clamp(10px,1.2vw,15px)}
 
 .cw-fmail{display:inline-block;margin-top:22px;font:700 var(--fs-lead) 'Bricolage Grotesque',sans-serif;color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:6px;transition:color .2s,text-decoration-color .2s}
 .cw-fmail:hover{color:#8fd0ee;text-decoration-color:#8fd0ee}
-.cw-fbot{margin-top:56px;padding-top:24px;border-top:1px solid var(--deep-line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;font-size:var(--fs-14);color:#b9b9bf}
+.cw-fbot{margin-top:36px;padding-top:24px;border-top:1px solid var(--deep-line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;font-size:var(--fs-14);color:#b9b9bf}
 .cw-fbot a{color:#fff;font-weight:700;text-decoration:none;transition:color .2s}
 .cw-fbot a:hover{color:#8fd0ee}
 
@@ -452,7 +452,7 @@ a[href^="mailto:"]{display:inline-flex;align-items:center;min-height:44px}
 @keyframes cwstep{0%,25%,100%{background-color:var(--line-3)}3%,22%{background-color:var(--pc)}}
 .flowline path{stroke-dasharray:4 6;animation:cwdash 1.4s linear infinite}
 /* illustrated product band */
-.cw-viz{--pc:var(--cw-blue);position:relative;margin-top:88px;background:var(--tint-band);box-shadow:0 0 0 100vmax var(--tint-band);padding:clamp(40px,6vw,88px) 0}
+.cw-viz{--pc:var(--cw-blue);position:relative;margin-top:24px;background:var(--tint-band);box-shadow:0 0 0 100vmax var(--tint-band);padding:clamp(28px,4vw,48px) 0}
 .cw-viz-green{--pc:var(--cw-green-600)}
 .cw-viz-navy{--pc:var(--navy-pc)}
 .cw-viz-teal{--pc:var(--cw-teal)}
@@ -466,7 +466,7 @@ a[href^="mailto:"]{display:inline-flex;align-items:center;min-height:44px}
 .cw-vh{display:flex;align-items:flex-start;gap:10px}
 .cw-vh .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--pc);color:#fff;font:700 var(--fs-12)/26px 'DM Sans',sans-serif;text-align:center;font-style:normal;letter-spacing:.02em}
 .cw-vh b{font:700 var(--fs-14)/1.2 'Bricolage Grotesque',sans-serif;letter-spacing:-.01em;padding-top:4px}
-.cw-vb{display:flex;flex-direction:column;gap:11px;flex:1;justify-content:center}
+.cw-vb{display:flex;flex-direction:column;gap:11px;flex:1;justify-content:flex-start}
 
 .col{display:flex;flex-direction:column;gap:6px;flex:1}
 .vdoc{display:flex;align-items:center;gap:10px;padding:9px 10px;background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-sm)}
@@ -537,7 +537,7 @@ a[href^="mailto:"]{display:inline-flex;align-items:center;min-height:44px}
 @media (min-width:1000px){.cw-prodtiles{grid-template-columns:repeat(2,1fr)!important}}
 @media (min-width:1196px){.cw-prodgrid{grid-template-columns:repeat(2,1fr)!important}
 /* side by side: names sit a fixed distance below the label, so they line up however long the subtitle is */
-.cw-prodgrid>article>div:first-child{justify-content:flex-start!important}.cw-prodgrid>article>div:first-child>div{margin-top:44px}
+.cw-prodgrid>article>div:first-child{justify-content:flex-start!important}.cw-prodgrid>article>div:first-child>div{margin-top:20px}
 /* ...and the coloured headers share one height, so the lists below start level */
 .cw-prodgrid>article{display:grid!important;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}
 /* ...and so do the highlight lists, ROI boxes and buttons: the body's pieces join the shared rows, so the
@@ -594,12 +594,13 @@ p{max-width:72ch}
 @media (max-width:700px){.cw-etabs{flex-wrap:wrap;overflow:visible;gap:0 22px}.cw-et{padding:12px 0 14px;font-size:var(--fs-16)}}
 @media (max-width:560px){.cw-ptabs{display:flex!important;width:100%;box-sizing:border-box;border-radius:var(--r-lg)!important}.cw-ptabs .cw-tab{flex:1 1 auto;padding:0 12px!important;white-space:nowrap;font-size:var(--fs-14)!important}}
 .cw-cat{margin:40px 0 0;font:800 var(--fs-h2)/1.04 'Bricolage Grotesque',sans-serif;letter-spacing:-.035em}
-.cw-vh{min-height:40px}
+.cw-vh{min-height:30px}
 .cw-rcol p{max-width:60ch}
-.cw-rcol .cw-close{margin:26px 0 0;padding-top:22px;border-top:1px solid var(--line);font:500 var(--fs-18)/1.55 'DM Sans',sans-serif;color:var(--ink);max-width:60ch}
+.cw-rcol .cw-close,.cw-copy .cw-close{margin:26px 0 0;padding-top:22px;border-top:1px solid var(--line);font:500 var(--fs-18)/1.55 'DM Sans',sans-serif;color:var(--ink);max-width:60ch}
 .cw-rcol .cw-close em{font-style:normal;font-weight:700;color:var(--green-text)}
 .cw-rcol .cw-close.navy em{color:var(--navy-text)}
 .cw-rcol .cw-close.teal em{color:var(--teal-text)}
+.cw-copy .cw-close em{font-style:normal;font-weight:700;color:var(--blue-text)}
 input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1878a4;outline-offset:1px}
 
 /* ==== static-site additions ==== */
@@ -658,17 +659,17 @@ button[disabled]{opacity:.6;cursor:progress}
 .cw-ptabs{display:inline-flex;flex-wrap:wrap;gap:6px;background:var(--tab-bg);border-radius:var(--r-pill);padding:6px}
 .cw-psec{margin-top:56px;padding:0 clamp(8px,2.5vw,32px) 44px}
 .cw-sh{font:800 var(--fs-h3)/1.05 'Bricolage Grotesque';letter-spacing:-0.03em;color:var(--ink)}
-.cw-intro{margin:14px 0 0;font-size:var(--fs-18);line-height:1.55;color:var(--ink-3);max-width:60ch}
+.cw-intro{margin:14px 0 0;font-size:var(--fs-18);line-height:1.55;color:var(--ink-3);max-width:80ch}
 .cw-copy{font-size:var(--fs-18);line-height:1.7;color:var(--ink-3);max-width:68ch}
 .cw-flow-n{font:800 var(--fs-hero)/.9 'Bricolage Grotesque';letter-spacing:-0.05em;color:var(--blue-ink)}
 .cw-flow-p{margin:0;font-size:var(--fs-lead);line-height:1.55;max-width:66ch;color:var(--ink)}
 .cw-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-xl);padding:clamp(24px,3vw,36px);min-height:0;display:flex;flex-direction:column;justify-content:space-between;gap:32px}
 .cw-card-t{margin:0;font:700 var(--fs-h3)/1.08 'Bricolage Grotesque';letter-spacing:-0.025em}
-.cw-card-d{margin:12px 0 0;font-size:var(--fs-18);line-height:1.5;color:var(--ink-2);max-width:34ch}
-.cw-card-note{margin-top:18px;font-size:var(--fs-14);color:var(--ink-4)}
-.cw-wb{background:var(--deep-2);border:1px solid var(--deep-line);border-radius:var(--r-lg);padding:22px;min-height:150px;display:flex;flex-direction:column;justify-content:flex-start;gap:24px}
+.cw-card-d{margin:12px 0 0;font-size:var(--fs-18);line-height:1.5;color:var(--ink-2);max-width:54ch}
+.cw-card>div{flex:1;display:flex;flex-direction:column}
+.cw-card-note{margin-top:auto;padding-top:18px;font-size:var(--fs-14);color:var(--ink-4)}
+.cw-wb{background:var(--deep-2);border:1px solid var(--deep-line);border-radius:var(--r-lg);padding:22px;display:flex;flex-direction:column;justify-content:flex-start;gap:24px}
 /* 3. stacked on phones the cards only need their text's height */
-@media (max-width:620px){.cw-wb{min-height:0}}
 /* Dark panels (footer, Company "What we bring"): in dark mode they sit on a dark page, so a hairline edge keeps their shape.
    --deep-edge is only set in dark mode. */
 .cw-deep{box-shadow:inset 0 0 0 1px var(--deep-edge,transparent)}
@@ -680,7 +681,7 @@ button[disabled]{opacity:.6;cursor:progress}
 .cw-cta{margin-top:64px;background:#1878a4;color:#fff;border-radius:var(--r-xl);padding:clamp(32px,5vw,56px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px 32px}
 .cw-h1{font:800 var(--fs-h1)/1.04 'Bricolage Grotesque';letter-spacing:-0.04em}
 .cw-input{min-height:48px;padding:0 16px;border:1px solid var(--line-4);border-radius:var(--r-md);font:400 var(--fs-16) 'DM Sans';color:var(--ink);background:var(--input)}
-.cw-phero-l{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;gap:48px;min-height:300px}
+.cw-phero-l{align-self:stretch;display:flex;flex-direction:column;justify-content:center;gap:36px}
 .cw-phero-h1{margin:0;font:700 var(--fs-hero)/.98 'Bricolage Grotesque';letter-spacing:-0.045em}
 .cw-phero-sub{margin:20px 0 0;font-size:var(--fs-lead);line-height:1.4;max-width:30ch;font-weight:400}
 .cw-h1{text-wrap:balance}
@@ -691,3 +692,14 @@ button[disabled]{opacity:.6;cursor:progress}
 .cw-herobtns{display:flex;flex-wrap:wrap;gap:12px}
 .cw-btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
 .cw-btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
+/* No single word left alone on a last line (browsers without it wrap as before) */
+p,.cw-open .d,.cw-card-d,.cw-wb-d,.cw-trust-d,.cw-roi .v,.cw-prodbody>div{text-wrap:pretty}
+/* Home product cards on wide screens: the picture sits beside the text, so the card stays short */
+@media (min-width:1000px){.cw-prodtiles .cw-prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);grid-template-rows:auto 1fr;gap:12px 24px}
+.cw-prodtiles .cw-prod>:first-child{grid-column:1/-1}
+.cw-prodtiles .cw-tvw{align-self:end;width:100%;margin-top:0}}
+/* Footer: the brand (two columns wide) and its three lists stay on one row */
+@media (min-width:1001px){.cw-foot>div:first-child{grid-template-columns:repeat(5,minmax(0,1fr))!important}}
+/* Grids of exactly four: four across or two by two, so the fourth never sits alone */
+@media (min-width:560px){.cw-four{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (min-width:1000px){.cw-four{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
