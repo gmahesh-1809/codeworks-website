@@ -17,7 +17,7 @@ const check = (name, ok, extra) => { if (!ok) failures++; console.log(`${ok ? 'P
   const visible = sel => page.locator(sel).first().isVisible();
 
   // Every page loads without script errors or broken requests.
-  for (const p of ['/', '/company/', '/products/', '/products/drishti/', '/products/spectra/', '/products/assay/', '/technology/', '/services/', '/resources/', '/contact/', '/privacy/', '/terms/']) {
+  for (const p of ['/', '/company/', '/products/', '/products/drishti/', '/products/spectra/', '/products/assay/', '/products/tarvanta/', '/technology/', '/services/', '/resources/', '/contact/', '/privacy/', '/terms/']) {
     await page.goto(BASE + p);
   }
   check('no script errors on any page', errors.length === 0, errors.join(' | '));
@@ -99,7 +99,7 @@ const check = (name, ok, extra) => { if (!ok) failures++; console.log(`${ok ? 'P
   await page.goto(BASE + '/');
   await page.mouse.move(5, 890);
   const slideOn = () => page.evaluate(() => [...document.querySelectorAll('.cw-slide')].findIndex(s => s.classList.contains('on')));
-  check('hero has a window per product', await page.locator('.cw-slide').count() === 3 && await slideOn() === 0);
+  check('hero has a window per product', await page.locator('.cw-slide').count() === 4 && await slideOn() === 0);
   await page.waitForTimeout(6500);
   check('hero advances to the next product', await slideOn() === 1);
   await page.click('#hs-tab-assay');
@@ -108,7 +108,7 @@ const check = (name, ok, extra) => { if (!ok) failures++; console.log(`${ok ? 'P
 
   // Products from src/_data/products.js: Assay appears everywhere the list is used.
   await page.goto(BASE + '/');
-  check('home shows a card per product', await page.locator('a.cw-prod').count() === 3 && await page.locator('a.cw-prod[href$="/products/assay/"]').count() === 1);
+  check('home shows a card per product', await page.locator('a.cw-prod').count() === 4 && await page.locator('a.cw-prod[href$="/products/assay/"]').count() === 1);
   check('products menu and footer list Assay', await page.locator('#cw-menu-products a[href$="/products/assay/"]').count() === 1 && await page.locator('.cw-foot a[href$="/products/assay/"]').count() === 1);
   await page.goto(BASE + '/products/assay/');
   check('Products marked current on the Assay page', await page.getAttribute('.cw-nav .cw-navgrp >> nth=0 >> a', 'aria-current') === 'page');
@@ -116,14 +116,18 @@ const check = (name, ok, extra) => { if (!ok) failures++; console.log(`${ok ? 'P
   check('Assay modules tab shows both modules', await visible('#panel-modules') && await page.locator('#panel-modules .cw-open').count() === 8);
   await page.goto(BASE + '/contact/?topic=assay');
   check('?topic=assay preselects Assay', await page.inputValue('select[name=topic]') === 'assay' && (await page.inputValue('textarea[name=message]')).includes('Assay'));
+  await page.goto(BASE + '/products/tarvanta/#start');
+  check('Tarvanta #start deep link opens How to Start', await visible('#panel-start') && !(await visible('#panel-overview')));
+  await page.click('#tab-capabilities');
+  check('Tarvanta capabilities tab shows its cards', await visible('#panel-capabilities') && await page.locator('#panel-capabilities .cw-open').count() === 7);
   const picked = [];
-  for (const k of ['drishti', 'spectra', 'assay']) {
+  for (const k of ['drishti', 'spectra', 'assay', 'tarvanta']) {
     await page.goto(BASE + '/products/' + k + '/');
     await page.click('.cw-phero a.cw-btn');
     await page.waitForLoadState();
     picked.push(await page.inputValue('select[name=topic]'));
   }
-  check('product "Talk to Us" buttons preselect their product', picked.join() === 'drishti,spectra,assay', picked.join());
+  check('product "Talk to Us" buttons preselect their product', picked.join() === 'drishti,spectra,assay,tarvanta', picked.join());
   await page.goto(BASE + '/contact/?topic=' + encodeURIComponent('x"]'));
   check('malformed ?topic= is ignored', await page.inputValue('select[name=topic]') === '');
 
@@ -170,7 +174,7 @@ const check = (name, ok, extra) => { if (!ok) failures++; console.log(`${ok ? 'P
   check('product structured data: software, company, breadcrumbs', (await ld('/products/spectra/')).join() === 'SoftwareApplication,Organization,BreadcrumbList');
   check('product pages use their own preview image', (await page.getAttribute('meta[property="og:image"]', 'content')).endsWith('/og-spectra.png'));
   const llms = await page.goto(BASE + '/llms.txt'), llmsText = await llms.text();
-  check('llms.txt is served, lists every product, plain text', llms.status() === 200 && ['Drishti.ai', 'Spectra', 'Assay'].every(n => llmsText.includes(`[${n}]`)) && !llmsText.includes('&amp;'));
+  check('llms.txt is served, lists every product, plain text', llms.status() === 200 && ['Drishti.ai', 'Spectra', 'Assay', 'Tarvanta'].every(n => llmsText.includes(`[${n}]`)) && !llmsText.includes('&amp;'));
   const robots = await (await page.goto(BASE + '/robots.txt')).text();
   check('robots.txt allows crawling and lists the sitemap', /Allow: \//.test(robots) && /Sitemap: /.test(robots));
 
